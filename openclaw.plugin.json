@@ -1,0 +1,56 @@
+{
+  "id": "clawmesh-compute",
+  "categories": [
+    "models"
+  ],
+  "enabledByDefault": false,
+  "providers": [
+    "clawmesh-compute"
+  ],
+  "providerCatalogEntry": "./provider.js",
+  "modelCatalog": {
+    "discovery": {
+      "clawmesh-compute": "refreshable"
+    }
+  },
+  "modelPricing": {
+    "providers": {
+      "clawmesh-compute": {
+        "external": false
+      }
+    }
+  },
+  "syntheticAuthRefs": ["clawmesh-compute"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "shareHostCompute": {
+        "type": "boolean",
+        "default": false
+      },
+      "port": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 65535,
+        "default": 9337
+      },
+      "modelId": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 256,
+        "pattern": "^(?!mesh$|auto$)[A-Za-z0-9._:/-]+$"
+      },
+      "contextWindow": {
+        "type": "integer",
+        "minimum": 1024,
+        "default": 4096
+      },
+      "maxTokens": {
+        "type": "integer",
+        "minimum": 1,
+        "default": 512
+      }
+    }
+  }
+}

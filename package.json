@@ -1,0 +1,27 @@
+{
+  "name": "clawmesh-compute",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Opt-in Mesh LLM provider for OpenClaw",
+  "files": [
+    "index.js",
+    "provider.js",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "peerDependencies": {
+    "openclaw": "2026.12.1"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
