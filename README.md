@@ -11,7 +11,7 @@ ClawMesh Compute is a community provider plugin for OpenClaw 2026.12.1. It expos
    curl http://127.0.0.1:9337/v1/models
    ```
 
-2. Pack the private checkout with `npm pack` and install the archive locally with `openclaw plugins install ./clawmesh-compute-0.1.0.tgz`.
+2. Clone this repository, run `npm pack` from the checkout, and install the archive locally with `openclaw plugins install ./clawmesh-compute-0.1.0.tgz`.
 3. Opt in by merging this entry into `plugins.entries`. Set `modelId` to an exact ID from the local server. Match the context and output limits to the serving configuration.
 
    ```json
