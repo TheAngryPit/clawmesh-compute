@@ -1,0 +1,43 @@
+{
+  "openclaw": {
+    "version": "2026.12.1",
+    "commit": "6a27c358fd6ccffdaa274b0760eb99085835b588"
+  },
+  "mesh": {
+    "mode": "local-model-only",
+    "version": "0.80.0",
+    "archiveSha256": "10f923a9634647b434c54acdb4760cbf6e7fc544367e63e638b66a0f28d6c887",
+    "platform": "Windows x64 CPU"
+  },
+  "model": {
+    "name": "Qwen2.5 0.5B Instruct Q4_K_M",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "contextWindow": 4096
+  },
+  "package": {
+    "withdrawalSha256": "234e52732d7183dcdbab94effa2f409255a1e6cbca020d704683ebda7cea4c69",
+    "version": "0.1.0",
+    "sourceCommit": "f9818e25d9f3694d0767e611dbb79cc9306507dd",
+    "withdrawalPackageDiff": "README only",
+    "positiveSha256": "c1882883038328b0dc6f6a0abf8665f3d66fa433a1eaa1aca933519b5f95fca1"
+  },
+  "installedDisabledCatalogCount": 0,
+  "optIn": {
+    "successfulToolCount": 0,
+    "status": "ok",
+    "model": "local-gguf/sha256-cfebc6bf792fd216",
+    "provider": "clawmesh-compute",
+    "catalogCountAfterExplicitTurn": 1,
+    "outputTokens": 162,
+    "fallback": false,
+    "responseQuality": "The tiny model echoed runtime context instead of giving a short greeting. Prompt and output omitted."
+  },
+  "optOut": {
+    "backendRequestCounting": false,
+    "oldModelRequestRejected": true,
+    "windowsLiveReload": "Persisted change; EPERM preparing the plugin peer symlink. Restarted the isolated Gateway.",
+    "rejection": "Unknown model",
+    "catalogCountAfterRemovingAgentDefault": 0
+  },
+  "multiplayer": "Disabled and unverified pending OpenClaw issue 211651"
+}

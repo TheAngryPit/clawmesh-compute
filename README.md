@@ -33,7 +33,14 @@ ClawMesh Compute is a community provider plugin for OpenClaw 2026.12.1. It expos
    }
    ```
 
-4. Refresh the model catalog with `openclaw models list --provider clawmesh-compute --refresh` and choose `clawmesh-compute/<model-id>` for your test agent. Review the agent's configured fallbacks if this model must be its only inference path.
+4. Run an agent turn with the exact reference to initialize the provider in the running Gateway. Review the agent's configured fallbacks if this model must be its only inference path.
+
+   ```sh
+   openclaw agent --agent main --model "clawmesh-compute/<model-id>" --message "Hello"
+   openclaw models list --all --provider clawmesh-compute --refresh
+   ```
+
+   Replace `<model-id>` with the exact ID from step 1. On OpenClaw 2026.12.1, the picker may remain empty until the first explicit turn or until the route is selected in agent settings.
 
 The plugin hides the generic `mesh` and `auto` routes. To withdraw the model, set `shareHostCompute` to `false`, remove the model from any agent defaults or fallbacks, and refresh the catalog. OpenClaw can still show a configured default in its picker after the route has stopped accepting turns. If OpenClaw reports that it saved the change but could not apply it, stop the Mesh process and restart the Gateway before relying on the new setting.
 
@@ -43,4 +50,4 @@ Only the host provider is available. Member contribution needs the revocable Gat
 
 ## Tests
 
-`npm test` exercises opt-in, exact model selection, missing or unhealthy models, and no catalog fallback. Tests use Node's test runner with no additional dependencies.
+`npm test` exercises opt-in, exact model selection, local authentication, and catalog withdrawal. Tests use Node's test runner with no additional dependencies. The [Windows Gateway smoke](verification/host-smoke.json) records the package, model, and observed outcomes.
